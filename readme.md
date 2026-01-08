@@ -1,8 +1,8 @@
 # Secure Role-Based Authentication System
 
-A full-stack web application featuring user registration, secure login, and an administrative dashboard. This project demonstrates modern security practices and real-time user feedback.
+A full-stack web form featuring user registration, secure login, and an administrative dashboard. This project demonstrates modern security practices and real-time user feedback.
 
-## 🚀 Features
+## Features
 
 ### 1. Security & Data Protection
 * **Password Hashing:** Uses PHP `password_hash()` with the BCRYPT algorithm to ensure passwords are never stored in plain text.
@@ -18,7 +18,7 @@ A full-stack web application featuring user registration, secure login, and an a
 
 ---
 
-## 🛠️ Technical Stack
+## Technical Stack
 * **Frontend:** HTML5, CSS3, JavaScript (ES6+)
 * **Backend:** PHP 8.x
 * **Database:** MySQL
@@ -26,7 +26,7 @@ A full-stack web application featuring user registration, secure login, and an a
 
 ---
 
-## 💻 Installation & Setup
+## Installation & Setup
 
 1.  **Clone/Download:** Download this repository and place the folder into your XAMPP `htdocs` directory.
 2.  **Database Setup:**
@@ -42,6 +42,6 @@ A full-stack web application featuring user registration, secure login, and an a
 
 ---
 
-## 📝 Usage Notes
+## Usage Notes
 * **Admin Access:** To test the admin dashboard, manually change the `role` column of a registered user to `admin` in the database, or register a user and update the table via phpMyAdmin.
 * **Validations:** The registration form requires a valid email format and a password containing at least one uppercase letter and one special character.
